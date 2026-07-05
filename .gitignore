@@ -1,0 +1,22 @@
+node_modules/
+artifacts/
+cache/
+coverage/
+.env
+.env.*
+
+# Eski Foundry qoldiqlari - audit repo'ga kirmaydi
+lib/
+out/
+cache_forge/
+broadcast/
+src/
+script/
+foundry.toml
+foundry.lock
+remappings.txt
+CreditSale_flatten.sol
+metadata.json
+verify.json
+.github/
+.gitmodules
