@@ -9,7 +9,7 @@ Trustless peer-to-peer deferred-payment ("nasiya") marketplace for the DUR token
 | CreditSale (verified) | `0x61a011ca9a21Ec4073fA7E20448cbec86958B182` |
 | DUR token (OpenZeppelin ERC-20, unmodified) | `0x92E1EbD0Cfac092047AB4a69B6E6a8ECA0687e26` |
 
-App & whitepaper: https://nasiyasale.vercel.app
+App & whitepaper: https://nasiyasale.vercel.app — used alongside the separate [ListingMarket](https://github.com/Rashkreal/ListingMarket) contract (WBTC credit market): two independent contracts, one shared UI.
 
 ## Design highlights
 
